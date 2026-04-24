@@ -1,0 +1,125 @@
+# =========================
+
+# GLOBAL
+
+# =========================
+
+*.log
+*.pot
+*.pyc
+**pycache**/
+*.sqlite3
+*.db
+.env
+.env.*
+*.local
+*.coverage
+coverage.xml
+htmlcov/
+dist/
+build/
+.tmp/
+temp/
+
+# =========================
+
+# PYTHON / DJANGO (BACKEND)
+
+# =========================
+
+# Byte-compiled / optimized
+
+*.py[cod]
+*$py.class
+
+# Virtual environments
+
+venv/
+env/
+ENV/
+.venv/
+
+# Django stuff
+
+*.log
+local_settings.py
+db.sqlite3
+staticfiles/
+
+# Migrations (optionnel ⚠️)
+
+# backend/**/migrations/*
+
+# !backend/**/migrations/**init**.py
+
+# Pytest / coverage
+
+.pytest_cache/
+.coverage
+.cache/
+
+# IDE
+
+.vscode/
+.idea/
+
+# =========================
+
+# NODE / REACT (FRONTEND)
+
+# =========================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/out/
+
+
+# React env
+
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Parcel / Vite
+
+.cache/
+.vite/
+
+# =========================
+
+# OS FILES
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# OPTIONAL (si Docker)
+
+# =========================
+
+docker-compose.override.yml
+*.pid
+
+# =========================
+
+# SECRET FILES
+
+# =========================
+
+*.pem
+*.key
+secrets.json
